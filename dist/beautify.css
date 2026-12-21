@@ -1,0 +1,237 @@
+/* Azpa 美化样式 - 增强视觉体验（绿色主色） */
+
+/* 1. 全局样式增强 */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 2. 主背景 - 添加微妙的渐变和光效 */
+.flex.h-screen.bg-azpa-bg {
+  background: 
+    radial-gradient(ellipse at 20% 0%, rgba(52, 211, 153, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 100%, rgba(5, 150, 105, 0.06) 0%, transparent 50%),
+    rgb(10, 14, 20);
+}
+
+/* 3. 侧边栏美化 */
+.bg-azpa-sidebar\/80 {
+  background: linear-gradient(180deg, rgba(15, 19, 25, 0.95) 0%, rgba(13, 17, 23, 0.95) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-right: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* 4. 对话历史项美化 */
+.group.flex.items-center.gap-3.px-3.py-2\\.5.rounded-lg.cursor-pointer.transition-all {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid transparent;
+}
+
+.group.flex.items-center.gap-3.px-3.py-2\\.5.rounded-lg.cursor-pointer.transition-all:hover {
+  background: linear-gradient(135deg, rgba(52, 211, 153, 0.12) 0%, rgba(5, 150, 105, 0.08) 100%);
+  border-color: rgba(52, 211, 153, 0.15);
+  transform: translateX(2px);
+}
+
+.group.flex.items-center.gap-3.px-3.py-2\\.5.rounded-lg.cursor-pointer.transition-all.bg-azpa-card {
+  background: linear-gradient(135deg, rgba(52, 211, 153, 0.15) 0%, rgba(5, 150, 105, 0.1) 100%);
+  border: 1px solid rgba(52, 211, 153, 0.2);
+  box-shadow: 0 4px 12px rgba(52, 211, 153, 0.08);
+}
+
+/* 5. 消息气泡美化 */
+/* 用户消息 */
+.bg-azpa-accent\/15.text-azpa-text.rounded-2xl {
+  background: linear-gradient(135deg, rgba(52, 211, 153, 0.2) 0%, rgba(16, 185, 129, 0.15) 100%);
+  border: 1px solid rgba(52, 211, 153, 0.25);
+  box-shadow: 0 4px 16px rgba(52, 211, 153, 0.1), 0 1px 3px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* AI消息 */
+.bg-azpa-card.text-azpa-text.rounded-2xl {
+  background: linear-gradient(180deg, rgb(24, 29, 36) 0%, rgb(22, 27, 34) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* 6. 输入区域美化 */
+.bg-azpa-card.border.border-azpa-border.rounded-xl {
+  background: linear-gradient(180deg, rgb(24, 29, 36) 0%, rgb(22, 27, 34) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25), 0 2px 8px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* 7. 发送按钮美化 */
+button:has(svg) {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* 8. 顶部导航栏美化 */
+.p-3.border-b.border-azpa-border {
+  background: linear-gradient(180deg, rgba(15, 19, 25, 0.98) 0%, rgba(15, 19, 25, 0.95) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.border-t.border-azpa-border {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* 9. 按钮悬停效果 */
+button[class*="transition"] {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+button[class*="transition"]:hover {
+  transform: translateY(-1px);
+}
+
+/* 10. 滚动条美化 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* 11. 消息操作按钮美化 */
+button[class*="opacity-0"] {
+  transition: all 0.2s ease;
+}
+
+/* 12. 新对话按钮美化 */
+.bg-azpa-accent {
+  background: linear-gradient(135deg, #34d399 0%, #10b981 100%);
+  box-shadow: 0 4px 14px rgba(52, 211, 153, 0.35);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bg-azpa-accent:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(52, 211, 153, 0.45);
+}
+
+/* 13. 搜索框美化 */
+input[type="text"],
+input[placeholder*="搜索"] {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+input[type="text"]:focus,
+input[placeholder*="搜索"]:focus {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(52, 211, 153, 0.3);
+  box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.1);
+}
+
+/* 14. 文本输入框美化 */
+textarea {
+  background: transparent;
+}
+
+/* 15. 动画增强 */
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* 16. 代码块美化 */
+.markdown-body pre,
+.markdown-body code {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+}
+
+/* 17. 分割线美化 */
+.border-azpa-border,
+[class*="border-azpa-border"] {
+  border-color: rgba(255, 255, 255, 0.06);
+}
+
+/* 18. 底部状态栏美化 */
+.border-t.border-azpa-border.bg-azpa-sidebar\/80 {
+  background: linear-gradient(180deg, rgba(13, 17, 23, 0.6) 0%, rgba(13, 17, 23, 0.9) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* 19. Logo区域美化 */
+.px-3.py-2.text-xs.font-medium.text-azpa-textSecondary\/50 {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 11px;
+}
+
+/* 20. 列表项日期分组美化 */
+.text-azpa-textSecondary\/50 {
+  color: rgba(149, 153, 166, 0.7);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+/* 21. 深色主题覆盖组件内联蓝色渐变 */
+.w-10.h-10.rounded-xl,
+div[style*="58a6ff"],
+div[style*="3b82f6"],
+div[style*="59, 130, 246"],
+div[style*="88, 166, 255"] {
+  background: linear-gradient(135deg, #34d399 0%, #10b981 100%) !important;
+}
+
+.bg-azpa-accent\/10,
+.bg-azpa-accent\/20,
+[class*="bg-azpa-accent\/"] {
+  background: rgba(52, 211, 153, 0.1) !important;
+  color: #34d399 !important;
+}
+
+.text-azpa-accent,
+[class*="text-azpa-accent"] {
+  color: #34d399 !important;
+}
+
+.border-azpa-accent\/30,
+[class*="border-azpa-accent"] {
+  border-color: rgba(52, 211, 153, 0.3) !important;
+}
+
+.bg-azpa-accent\/15.text-azpa-text.rounded-2xl,
+div[class*="bg-azpa-accent"][class*="rounded-2xl"] {
+  background: linear-gradient(135deg, rgba(52, 211, 153, 0.2) 0%, rgba(16, 185, 129, 0.15) 100%) !important;
+  border: 1px solid rgba(52, 211, 153, 0.25) !important;
+}
